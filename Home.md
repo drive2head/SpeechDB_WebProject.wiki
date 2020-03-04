@@ -1,3 +1,18 @@
-**Welcome to the SpeechDB_WebProject wiki!**
-![](https://memepedia.ru/wp-content/uploads/2017/12/GettyImages-490599708.jpg)
+### ******Welcome to the SpeechDB wiki!******
+<img src="https://memepedia.ru/wp-content/uploads/2017/12/GettyImages-490599708.jpg" width="40%"/>
+
+# Что такое SpeechDB Project ?
+Данный проект представляет разработку системы для лингвистической разметки аудиозаписей.
+
+Пользователи имеют возможность:
+* загружать аудиозаписи :heavy_check_mark:
+* добавлять разметку загруженных аудиозаписей :heavy_check_mark:
+* изменять уже существующую разметку :x:
+* проверять разметки, добавленные другими пользователями* :x:
+
+\* - функция доступна лишь привилегированным пользователям
+
+# Как устроен проект?
+Внутренне проект разделен на [клиентскую](https://github.com/drive2head/SpeechDB_WebProject/tree/master/front) и [серверную](https://github.com/drive2head/SpeechDB_WebProject/tree/master/server) части. Если кратко, то клиентская часть представляет собой веб-сайт, а серверная обеспечивает взаимодействие пользователей с речевым корпусом (базой данных) посредством этого веб-сайта.
+
 
